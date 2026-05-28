@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion E-commerce Product Page</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+      }
+      #flex-container {
+        display: flex;
+        padding: 0px;
+        margin: 0px;
+        width: 100%;
+        min-height: 100vh;
+      }
+      .left-content {
+        flex: 50%;
+        display: flex;
+        padding: 20px;
+      }
+      .img-large {
+        flex-grow: 2;
+        width: 60%;
+        height: 100%;
+        margin-right: 10px;
+      }
+      .right-small-images {
+        flex-grow: 1;
+        width: 40%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .right-small-images img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+      }
+      .right-small-images img:last-child{
+        margin-bottom: 0px;
+      }
+      
+      .right-content {
+        font-family: Montserrat;
+        flex: 50%;
+        display: flex;
+        flex-direction: column;
+        padding: 30px;
+        background: white;
+        text-align: right;
+        align-items: flex-end;
+      }
+      .top-bar {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+      }
+      .begin-session {
+        font-size: 14px;
+        margin-right: 20px;
+      }
+      .cart-icon {
+        width: 25px;
+        height: 25px;
+      }
+      .product-name {
+        margin-top: 150px;
+        font-size: 32px;
+        letter-spacing: 2px;
+      }
+      .price {
+        font-size: 22px;
+        margin-top: -20px;
+      }
+      .color-info {
+        font-size: 14px;
+        color: #828282;
+        margin: 50px 0;
+      }
+      .description {
+        margin-top: 20px;
+        width: 100%;
+        font-size: 14px;
+        line-height: 18px;
+        text-align: right;
+      }
+      .size-wrapper {
+        margin-top: 20px;
+      }
+      .size-box {
+        font-size: 14px;
+        padding: 12px;
+        margin: 3px;
+        width: 42px;
+        height: 42px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid black;
+        cursor: pointer;
+      }
+      .size-guide {
+        font-size: 12px;
+        margin-top: 5px;
+        display: inline-block;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+      .size-section {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        margin: 50px 0px;
+      }
+      .add-to-bag {
+        margin-top: 40px;
+        font-size: 18px;
+        padding: 22px 115px;
+        background: black;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      .footer {
+        margin-top: 20px;
+      }
+      .footer a {
+        font-size: 12px;
+        line-height: 15px;
+        color: black;
+        margin-top: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="flex-container">
+      <div class="left-content">
+        <img src="images/image1.png" class="img-large" />
+        <div class="right-small-images">
+          <img src="images/image2.png">
+          <img src="images/image3.png">
+          <img src="images/image4.png">
+          <img src="images/image5.png">
+        </div>
+      </div>
+      <div class="right-content">
+        <div class="top-bar">
+          <span class="begin-session">BEGIN SESSION</span>
+          <img src="images/Card.png" class="cart-icon" />
+        </div>
+        <h1 class="product-name">TRACK BUTTONS</h1>
+        <div class="price">$ 199,99</div>
+        <div class="color-info">IVORY WHITE | 7272/337</div>
+        <div class="description">
+          We work with our suppliers, workers, unions and <br> international bodies
+          to develop a supply chain where human <br> rights are promoted and
+          respected, contributing to the <br> United Nations Sustainable Development
+          Goals.
+        </div>
+        <div class="size-section">
+          <div class="size-wrapper">
+            <span class="size-box">EP</span>
+            <span class="size-box">P</span>
+            <span class="size-box">M</span>
+            <span class="size-box">G</span>
+            <span class="size-box">EG</span>
+          </div>
+          <a href="#" class="size-guide">SIZE GUIDE</a>
+        </div>
+
+        <button class="add-to-bag">ADD TO BAG</button>
+        <div class="footer">
+          <p>ADD TO FAVORITES</p>
+          <p>CALCULATE SHIPPING AND DELIVERY</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
